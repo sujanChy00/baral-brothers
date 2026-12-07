@@ -1,6 +1,6 @@
 # Baral Brothers Co., Ltd.
 
-Baral Brothers Co., Ltd. is a Japan-based engineering and facility support company providing reliable project coordination, on-site services, and technology solutions. Based in Saitama City, we specialize in supporting high-standard environments including U.S. Base Facilities, government-related projects, hospitality, and commercial sites.
+Baral Brothers Co., Ltd. is a Japan-based engineering & facility support company providing reliable project coordination, on-site services, and technology solutions. Based in Saitama City, we specialize in supporting high-standard environments including U.S. Base Facilities, government-related projects, hospitality, and commercial sites.
 
 ## 🚀 Core Services
 
